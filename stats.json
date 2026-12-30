@@ -1,0 +1,48 @@
+{
+ "repo": "9600-recreation-apis-for-agents-by-agentpopulation",
+ "title": "Recreation API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 9606,
+ "unique_urls": 9606,
+ "services": 1922,
+ "formats": {
+  "json": 9258,
+  "xml": 150,
+  "geojson": 99,
+  "csv": 99
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 4790,
+  "Government & Open Data": 3054,
+  "Transport & Mobility": 666,
+  "Hydrology & Oceans": 290,
+  "Environment": 217,
+  "Weather & Climate": 165,
+  "Statistics & Economy": 164,
+  "Hazards": 108,
+  "Aviation": 48,
+  "Energy": 37,
+  "Health": 32,
+  "Maritime": 19,
+  "Science": 10,
+  "Finance": 6
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `recreation, sports, stadium`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Recreation_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 9606
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
